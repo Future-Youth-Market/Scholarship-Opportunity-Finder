@@ -4,7 +4,7 @@ A student-led scholarship discovery website by Future Youth Market. Built with R
 
 ## Run locally
 
-Use Node 24.14.1 and npm (`.nvmrc`).
+Use Node 24.14.1 and npm 11.11.0. The exact deployment versions are configured in `netlify.toml`.
 
 ```sh
 npm ci
