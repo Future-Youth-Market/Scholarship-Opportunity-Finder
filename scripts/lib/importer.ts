@@ -62,7 +62,12 @@ export function normalizeDate(value: unknown): {
   if (value instanceof Date) {
     if (Number.isNaN(value.getTime())) return { text: "Invalid Excel date" };
     // The reader interprets the workbook's date system and number formats in UTC.
-    if (value.getUTCHours() || value.getUTCMinutes() || value.getUTCSeconds())
+    if (
+      value.getUTCHours() ||
+      value.getUTCMinutes() ||
+      value.getUTCSeconds() ||
+      value.getUTCMilliseconds()
+    )
       return { text: value.toISOString() };
     return { date: value.toISOString().slice(0, 10) };
   }
@@ -112,7 +117,7 @@ export function normalizeRows(
     if (deadline.text) s.deadlineText = deadline.text;
     if (checked.date) s.lastChecked = checked.date;
     if (checked.text) s.lastCheckedText = checked.text;
-    const errors = validateScholarship(s),
+    const errors = validateScholarship(s, today),
       warnings: string[] = [];
     if (
       row.length > headers.length &&
@@ -133,8 +138,6 @@ export function normalizeRows(
       warnings.push(`Unparsed deadline preserved: ${s.deadlineText}`);
     if (s.lastCheckedText)
       warnings.push(`Unparsed Last Checked preserved: ${s.lastCheckedText}`);
-    if (s.lastChecked && s.lastChecked > today)
-      errors.push("Last Checked is in the future");
     if (s.deadline && s.deadline < today)
       warnings.push(
         "Deadline is in the past; do not imply applications are open",
@@ -215,7 +218,7 @@ export async function readSource(
   if (extension === ".csv")
     return parse(bytes, {
       bom: true,
-      skip_empty_lines: true,
+      skip_empty_lines: false,
       relax_column_count: true,
     });
   if (![".xlsx", ".xlsm"].includes(extension))

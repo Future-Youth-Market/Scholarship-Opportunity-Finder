@@ -16,8 +16,22 @@ export function reviewStatus(
   return decision?.status ?? "pending-review";
 }
 export function validateResearch(records: ResearchRecord[]): void {
+  if (!Array.isArray(records))
+    throw new Error("Research data must be an array");
   const ids = new Set<string>();
   for (const r of records) {
+    if (
+      !r ||
+      typeof r !== "object" ||
+      validateScholarship(r.scholarship).length ||
+      !Array.isArray(r.errors) ||
+      !Array.isArray(r.warnings) ||
+      [...r.errors, ...r.warnings].some((value) => typeof value !== "string") ||
+      !Number.isInteger(r.sourceRow) ||
+      r.sourceRow < 2
+    ) {
+      throw new Error("Invalid research record");
+    }
     if (ids.has(r.scholarship.id)) throw new Error("Duplicate research ID");
     ids.add(r.scholarship.id);
     if (
@@ -29,8 +43,20 @@ export function validateResearch(records: ResearchRecord[]): void {
   }
 }
 export function validateDecisions(decisions: ReviewDecision[]): void {
+  if (!Array.isArray(decisions))
+    throw new Error("Review decisions must be an array");
   const keys = new Set<string>();
   for (const d of decisions) {
+    if (
+      !d ||
+      typeof d !== "object" ||
+      typeof d.id !== "string" ||
+      !/^[a-z0-9-]+$/.test(d.id) ||
+      typeof d.reviewer !== "string" ||
+      typeof d.note !== "string"
+    ) {
+      throw new Error("Invalid review decision");
+    }
     const key = `${d.id}:${d.contentHash}`;
     if (keys.has(key)) throw new Error(`Duplicate review decision: ${d.id}`);
     keys.add(key);
@@ -65,6 +91,8 @@ export function validatePublished(data: Listing[], reviews: ReviewDecision[]) {
   if (!Array.isArray(data)) throw new Error("Public data must be an array");
   const ids = new Set<string>();
   for (const listing of data) {
+    if (!listing || typeof listing !== "object" || Array.isArray(listing))
+      throw new Error("Invalid public record");
     const { reviewStatus, ...s } = listing;
     if (validateScholarship(s).length || ids.has(s.id))
       throw new Error("Invalid or duplicate public record");

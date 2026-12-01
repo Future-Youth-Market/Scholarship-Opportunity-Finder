@@ -53,7 +53,13 @@ export function validUrl(value: string): boolean {
     return false;
   }
 }
-export function validateScholarship(s: Scholarship): string[] {
+export function validateScholarship(
+  value: unknown,
+  today = new Date().toISOString().slice(0, 10),
+): string[] {
+  if (!value || typeof value !== "object" || Array.isArray(value))
+    return ["Scholarship must be an object"];
+  const s = value as Scholarship;
   const errors: string[] = [];
   for (const key of ["id", "name", "provider", "informationUrl"] as const)
     if (typeof s[key] !== "string" || !s[key].trim())
@@ -67,6 +73,12 @@ export function validateScholarship(s: Scholarship): string[] {
   for (const key of ["deadline", "lastChecked"] as const)
     if (s[key] && !isDate(s[key]))
       errors.push(`${key} must be a real YYYY-MM-DD date`);
+  if (
+    typeof s.lastChecked === "string" &&
+    isDate(s.lastChecked) &&
+    s.lastChecked > today
+  )
+    errors.push("Last Checked is in the future");
   for (const [key, value] of Object.entries(s))
     if (typeof value !== "string") errors.push(`${key} must be text`);
   return errors;

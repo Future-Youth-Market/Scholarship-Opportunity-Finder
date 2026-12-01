@@ -7,6 +7,7 @@ import {
   mkdirSync,
   writeFileSync,
   rmSync,
+  readdirSync,
 } from "node:fs";
 import { join, resolve } from "node:path";
 import { expect, it } from "vitest";
@@ -19,6 +20,12 @@ import {
   contentHash,
   readSource,
 } from "../../scripts/lib/importer";
+import { atomicWrite } from "../../scripts/lib/files";
+import {
+  validatePublished,
+  validateResearch,
+  validateDecisions,
+} from "../../scripts/lib/review";
 import { selectListings } from "../../scripts/lib/review";
 import { scholarshipDataPlugin } from "../../scripts/lib/data-plugin";
 import type { ReviewDecision } from "../data/schema";
@@ -96,6 +103,9 @@ it("preserves partial and unknown dates instead of inventing precision", () => {
   expect(normalizeDate("01/02/2027")).toEqual({ text: "01/02/2027" });
   expect(normalizeDate("2026-02-30")).toEqual({ text: "2026-02-30" });
   expect(normalizeDate(null)).toEqual({});
+  expect(normalizeDate(new Date("2027-01-01T00:00:00.001Z"))).toEqual({
+    text: "2027-01-01T00:00:00.001Z",
+  });
 });
 it("reports missing fields, unsafe links, duplicates, and missing optional values", () => {
   const missing = [...row];
@@ -277,4 +287,74 @@ it("review and generation CLIs require acknowledgment and preserve publication o
   } finally {
     rmSync(temp, { recursive: true, force: true });
   }
+});
+
+it("preserves CSV spreadsheet row numbers around blank rows", async () => {
+  const directory = mkdtempSync(join(testRoot, "fym-row-numbers-"));
+  try {
+    const file = join(directory, "rows.csv");
+    const values = row.map((value) =>
+      value instanceof Date ? value.toISOString().slice(0, 10) : value,
+    );
+    const quote = (value: unknown) =>
+      '"' + String(value).replaceAll('"', '""') + '"';
+    writeFileSync(
+      file,
+      columns.join(",") + "\n\n" + values.map(quote).join(",") + "\n",
+    );
+    expect(normalizeRows(await readSource(file))[0].sourceRow).toBe(3);
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+it("removes temporary output after an atomic rename failure", () => {
+  const directory = mkdtempSync(join(testRoot, "fym-atomic-"));
+  try {
+    const target = join(directory, "existing-directory");
+    mkdirSync(target);
+    expect(() => atomicWrite(target, { synthetic: true })).toThrow();
+    expect(readdirSync(directory)).toEqual(["existing-directory"]);
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+it("rejects future research dates even on public snapshot validation", () => {
+  const scholarship = {
+    ...records()[0].scholarship,
+    lastChecked: "9999-01-01",
+  };
+  const decision: ReviewDecision = {
+    id: scholarship.id,
+    contentHash: contentHash(scholarship),
+    status: "approved",
+    reviewer: "SYNTHETIC reviewer",
+    reviewedAt: "2026-11-09",
+    note: "Synthetic test only",
+  };
+  expect(() =>
+    validatePublished(
+      [{ ...scholarship, reviewStatus: "approved" }],
+      [decision],
+    ),
+  ).toThrow("Invalid");
+});
+
+it("rejects malformed JSON metadata with useful validation messages", () => {
+  expect(() => validateResearch(null as never)).toThrow(
+    "Research data must be an array",
+  );
+  expect(() =>
+    validateResearch([{ ...records()[0], warnings: null }] as never),
+  ).toThrow("Invalid research record");
+  expect(() => validateDecisions([null] as never)).toThrow(
+    "Invalid review decision",
+  );
+  expect(() => validateDecisions({} as never)).toThrow(
+    "Review decisions must be an array",
+  );
+  expect(() => validatePublished([null] as never, [])).toThrow(
+    "Invalid public record",
+  );
 });

@@ -16,7 +16,7 @@ Open the localhost URL printed by Vite. The dev server is a **local research pre
 ## Functionality
 
 - Textured butter-yellow homepage inspired by Anna's proposal; branding in `src/config.ts`.
-- `/scholarships`: keyword search over name, organization, eligibility and restrictions, deadline or name sorting, URL-persisted controls, result counts and empty states.
+- `/scholarships`: keyword search over name, organization, eligibility and restrictions, deadline/name/award sorting, location-word/age/award controls, URL-persisted controls, result counts and empty states.
 - `/scholarships/:id`: full requirements, restrictions, notes, award text, date information and safe official links.
 - Upcoming dates sort before past and unknown dates. A future deadline never implies that applications are open. Search is not an eligibility determination.
 - `.xlsm`, `.xlsx`, and CSV importer: static ZIP/XML reads only; macros are never executed. No Python or Excel installation required.

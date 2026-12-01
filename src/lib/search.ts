@@ -13,11 +13,34 @@ export function searchScholarships<T extends Scholarship>(
       .includes(term),
   );
 }
-// Only compare explicit dollar amounts. The first value in an annual breakdown
-// is the headline award; a range is compared by its upper endpoint.
+// Compare only explicit dollar amounts, using the upper endpoint of a range.
 export function awardAmount(award?: string): number | undefined {
-  const match = award?.match(/^(?:up to\s+)?\$([\d,]+)(?:\s*[-–—]\s*\$([\d,]+))?(?=\s|\(|$)/i);
-  return match ? Number((match[2] ?? match[1]).replaceAll(",", "")) : undefined;
+  const text = award?.trim();
+  if (!text) return undefined;
+  const amount = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d{1,2})?";
+  const pattern = new RegExp(
+    "^(?:up to\\s+)?\\$(" +
+      amount +
+      ")(?:\\s*[-–—]\\s*\\$?(" +
+      amount +
+      "))?(?=\\s|\\(|$)",
+    "i",
+  );
+  const match = text.match(pattern);
+  if (
+    !match ||
+    /^\s*(?:thousand|million|billion|[km]\b)/i.test(text.slice(match[0].length))
+  )
+    return undefined;
+  const lower = Number(match[1].replaceAll(",", ""));
+  const upper = Number((match[2] ?? match[1]).replaceAll(",", ""));
+  if (
+    !Number.isFinite(upper) ||
+    upper > Number.MAX_SAFE_INTEGER ||
+    upper < lower
+  )
+    return undefined;
+  return upper;
 }
 
 export function matchesCriteria(
@@ -26,17 +49,42 @@ export function matchesCriteria(
   age: number | undefined,
   minimumAward: number,
 ): boolean {
-  const text = [scholarship.eligibility, scholarship.restrictions].filter(Boolean).join("\n");
-  const normalize = (value: string) => value.toLowerCase().replace(/[.]/g, "").replace(/\s+/g, " ").trim();
-  if (location.trim() && !normalize(text).includes(normalize(location))) return false;
-  if (minimumAward && (awardAmount(scholarship.award) ?? 0) < minimumAward) return false;
+  const normalize = (value: string) =>
+    value
+      .normalize("NFKC")
+      .toLowerCase()
+      .replaceAll(".", "")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  const text = [scholarship.eligibility, scholarship.restrictions]
+    .filter(Boolean)
+    .join("\n");
+  const place = normalize(location);
+  if (place && !(" " + normalize(text) + " ").includes(" " + place + " "))
+    return false;
+  if (minimumAward > 0 && (awardAmount(scholarship.award) ?? 0) < minimumAward)
+    return false;
   if (age === undefined) return true;
 
-  // Read explicit limits in eligibility text. Conditional restrictions such as
-  // parental consent remain on the detail page.
-  const eligibility = scholarship.eligibility ?? "";
-  const range = eligibility.match(/\bages?\s*:?\s*(\d{1,2})\s*[-–—]\s*(\d{1,2})\b/i);
-  const under = eligibility.match(/\bunder\s+(?:the age\s+(?:of\s+)?)?(\d{1,2})\b/i);
+  // Conditional consent or alternative pathways do not establish an age limit.
+  const eligibility = (scholarship.eligibility ?? "")
+    .split("\n")
+    .map((line) => line.replace(/^\s*[-~–—•*]\s*/, "").trim())
+    .filter(
+      (line) =>
+        /^(?:ages?\s*:|(?:applicants?|students?|candidates?)\s+(?:must be|aged?|ages?)\b|must be\b|be\b|unmarried\b)/i.test(
+          line,
+        ) &&
+        !/\b(?:if|unless|parent|parental|guardian|consent)\b/i.test(line) &&
+        !/\bor\b/i.test(line.replace(/\bor (?:younger|older)\b/gi, "")),
+    )
+    .join("\n");
+  const range = eligibility.match(
+    /\bages?\s*:?\s*(\d{1,2})\s*[-–—]\s*(\d{1,2})\b/i,
+  );
+  const under = eligibility.match(
+    /\bunder\s+(?:the age\s+(?:of\s+)?)?(\d{1,2})\b/i,
+  );
   const younger = eligibility.match(/\b(\d{1,2})\s+or younger\b/i);
   const older = eligibility.match(/\b(\d{1,2})\s+or older\b/i);
   if (range && (age < Number(range[1]) || age > Number(range[2]))) return false;
@@ -62,7 +110,9 @@ export function sortScholarships<T extends Scholarship>(
       const right = awardAmount(b.award);
       if (left === undefined) return right === undefined ? name(a, b) : 1;
       if (right === undefined) return -1;
-      return (order === "award-high" ? right - left : left - right) || name(a, b);
+      return (
+        (order === "award-high" ? right - left : left - right) || name(a, b)
+      );
     }
     const difference = group(a) - group(b);
     if (difference) return difference;
