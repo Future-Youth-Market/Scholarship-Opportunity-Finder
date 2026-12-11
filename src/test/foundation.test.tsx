@@ -29,6 +29,19 @@ function view(
   );
 }
 describe("validation and discovery", () => {
+  it("shows approved listings on the production homepage without preview labels", () => {
+    view("/", [{ ...record, reviewStatus: "approved" }], false);
+    expect(
+      screen.getByRole("heading", { name: record.name }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText("1 opportunity in the directory."),
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByText("LOCAL RESEARCH PREVIEW"),
+    ).not.toBeInTheDocument();
+    expect(screen.queryByText("Pending review")).not.toBeInTheDocument();
+  });
   it("validates dates and safe URLs", () => {
     expect(isDate("2024-02-29")).toBe(true);
     expect(isDate("2026-02-30")).toBe(false);
@@ -69,9 +82,12 @@ describe("pages", () => {
   it("supports directory search, results count, clear search and sort", () => {
     view("/scholarships");
     expect(screen.getByRole("status")).toHaveTextContent("1 opportunity");
-    fireEvent.change(screen.getByRole("searchbox", { name: "Search scholarships" }), {
-      target: { value: "unmatched" },
-    });
+    fireEvent.change(
+      screen.getByRole("searchbox", { name: "Search scholarships" }),
+      {
+        target: { value: "unmatched" },
+      },
+    );
     expect(screen.getByText("No matching scholarships")).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "Clear search" }));
     expect(screen.getByRole("status")).toHaveTextContent("1 opportunity");

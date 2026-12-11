@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. On this workstation, 13 actual entries from Avanthi's XLSM export are imported locally and all are pending review. Unpublished research is ignored by Git, so another clone begins with an empty preview until an authorized maintainer imports the source export. Obtain it through the team's approved private sharing process. Do not commit research files or upload a dev-server bundle.
+Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. On this workstation, 27 entries from Avanthi's XLSM export are present locally and all are pending review. A corrected private working export and an exact-content approval report have been prepared; neither is publication authorization. Unpublished research is ignored by Git, so another clone begins with an empty preview until an authorized maintainer imports the source export. Obtain it through the team's approved private sharing process. Do not commit research files or upload a dev-server bundle.
 
 ## Functionality
 
@@ -35,7 +35,11 @@ Open the localhost URL printed by Vite. The dev server is a **local research pre
 | `npm run build`                                                     | Validate approval evidence and build production `dist`                                 |
 | `npm run preview`                                                   | Serve the production build, **not** unapproved research                                |
 
-All 13 imported entries are pending; `data/reviews.json` and the public dataset are empty. No live data claims have been independently verified by this implementation. No deployment or production-domain change was made. Final brand/design and publication remain subject to Olivia's approval.
+All 27 imported entries are pending; `data/reviews.json` and the public dataset are empty. Provider-source checks and proposed corrections are recorded privately, not treated as publication approval. No production deployment was made. Publication remains subject to Olivia's approval.
+
+## Launch gate
+
+`npm run validate:release` requires at least one valid, content-approved public listing. `npm run check:release` applies this gate before all ordinary checks. Netlify's **production** context uses `check:release`; CI also reports launch readiness. An empty dataset is still allowed by `npm run check` and by non-production builds for development and tests. A successful ordinary build does **not** mean the scholarship launch is ready. See [release investigation](docs/PRODUCTION-DATA-FIX.md).
 
 ## Documentation
 

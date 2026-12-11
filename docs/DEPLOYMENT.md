@@ -1,5 +1,22 @@
 # Netlify deployment — approval required
 
+## Current release gate (December 10, 2026)
+
+The application has now been merged into main. The historical audit below
+describes the earlier branch state, not the current release recommendation.
+After Olivia approves the release PR, use `main` as the production branch,
+repository root as base, and `dist` as publish directory. `netlify.toml` sets
+the production-context command to `npm run check:release`. This fails clearly
+until approved public records have been generated and committed. Other contexts
+retain `npm run check` for development previews. No environment variable can
+publish pending research. Verify the resolved Netlify production command and SHA
+in the build log; remove a conflicting UI override if one exists.
+
+Run `npm run build` and `npm run preview` to reproduce the current public view.
+Real-record preview verification remains blocked while the public JSON is empty.
+See PRODUCTION-DATA-FIX.md and the private publication approval report before
+authorizing any production deployment. Node and npm configuration is unchanged.
+
 No hosting connection, domain/DNS change or production publication was performed. Local development is the only preview of pending research.
 
 ## Local previews

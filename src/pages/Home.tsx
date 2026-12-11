@@ -2,7 +2,9 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { PageContainer } from "../components/Layout";
 import { site } from "../config";
-export function Home() {
+import type { Listing } from "../data/schema";
+import { ScholarshipCard } from "../components/ScholarshipCard";
+export function Home({ scholarships = [] }: { scholarships?: Listing[] }) {
   const [query, setQuery] = useState(""),
     navigate = useNavigate();
   return (
@@ -66,6 +68,29 @@ export function Home() {
             </button>
           </form>
         </section>
+        {scholarships.length > 0 && (
+          <section className="how-section" aria-labelledby="browse-heading">
+            <div className="section-heading">
+              <h2 id="browse-heading">Explore scholarship opportunities</h2>
+              <p>
+                {scholarships.length}{" "}
+                {scholarships.length === 1 ? "opportunity" : "opportunities"} in
+                the directory.
+              </p>
+            </div>
+            <div className="scholarship-grid">
+              {scholarships.slice(0, 3).map((scholarship) => (
+                <ScholarshipCard
+                  key={scholarship.id}
+                  scholarship={scholarship}
+                />
+              ))}
+            </div>
+            <Link className="text-action" to="/scholarships">
+              Browse all scholarships →
+            </Link>
+          </section>
+        )}
         <section
           id="how-it-works"
           className="how-section"

@@ -1,5 +1,15 @@
 # Research updates and content review
 
+## Launch readiness versus ordinary builds
+
+Importing updates private research; approving records saves exact-content human
+decisions; generating creates the public snapshot; deploying publishes that
+snapshot. None of these steps implies authorization for the next one.
+`npm run check` permits empty data for development. Before launch, use
+`npm run check:release`, which fails on an empty public snapshot and then runs
+all normal checks. Netlify production and CI enforce the release gate. A green
+ordinary build with zero records is not launch-ready. See PRODUCTION-DATA-FIX.md.
+
 Avanthi owns source research; Olivia controls publication approval. Last Checked is not a publication decision. No real record was approved automatically.
 
 ## Repeatable update

@@ -2,7 +2,7 @@ name: Deployment checks
 
 on:
   push:
-    branches: [week-2-design-data]
+    branches: [main, week-2-design-data, fix/production-scholarship-data]
   pull_request:
     branches: [main]
 
@@ -54,3 +54,5 @@ jobs:
         run: npm run build
       - name: Full Netlify command
         run: npm run check
+      - name: Launch readiness (requires approved public listings)
+        run: npm run validate:release
