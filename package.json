@@ -12,6 +12,8 @@
     "test": "vitest run",
     "import:data": "node scripts/import-scholarships.ts",
     "validate:data": "node scripts/check-data.ts",
+    "validate:release": "node scripts/check-data.ts --require-listings",
+    "check:release": "npm run validate:release && npm run check",
     "check": "npm run validate:data && npm run typecheck && npm run lint && npm test && npm run build",
     "review:data": "node scripts/review-data.ts",
     "generate:data": "node scripts/publish-data.ts"

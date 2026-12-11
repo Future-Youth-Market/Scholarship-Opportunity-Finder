@@ -27,6 +27,12 @@ export function ScholarshipCard({ scholarship: s }: { scholarship: Listing }) {
         {s.eligibility ||
           "Eligibility details have not been provided. Confirm requirements with the provider."}
       </p>
+      {s.notes && (
+        <p className="directory-note">
+          <strong>Confirm before applying: </strong>
+          {s.notes}
+        </p>
+      )}
       <div className="card-bottom">
         <div>
           <span className="eyebrow">Award information</span>

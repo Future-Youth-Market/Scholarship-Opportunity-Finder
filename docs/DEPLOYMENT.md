@@ -1,11 +1,29 @@
 # Netlify deployment — approval required
 
+## Current release gate (December 10, 2026)
+
+The application has now been merged into main. The historical audit below
+describes the earlier branch state, not the current release recommendation.
+After Olivia approves the release PR, use `main` as the production branch,
+repository root as base, and `dist` as publish directory. `netlify.toml` sets
+the production-context command to `npm run check:release`. This fails clearly
+until approved public records have been generated and committed. Other contexts
+retain `npm run check` for development previews. No environment variable can
+publish pending research. Verify the resolved Netlify production command and SHA
+in the build log; remove a conflicting UI override if one exists.
+
+Run `npm run build` and `npm run preview` to reproduce the current public view.
+The public snapshot now contains all 27 listings and passes the nonempty release
+gate. The user explicitly authorized merging PR #2 and publishing every listing.
+See ALL-LISTINGS-RELEASE.md for the scope and visible confirmation notes. Verify
+the final PR checks and live deployment. Node and npm configuration is unchanged.
+
 No hosting connection, domain/DNS change or production publication was performed. Local development is the only preview of pending research.
 
 ## Local previews
 
-- `npm run dev`: private research preview on 127.0.0.1. Do not expose it on a public host or tunnel. Import private research first for 13 local records; another clone has none until an authorized import.
-- `npm run build` followed by `npm run preview`: production-equivalent preview with approved data only. Currently shows a truthful empty directory because no research is approved.
+- `npm run dev`: private research preview on 127.0.0.1. Do not expose it on a public host or tunnel. This workstation has 27 private records; another clone has none until an authorized import.
+- `npm run check:release` followed by `npm run preview`: production-equivalent preview with 27 approved public records, including visible unconfirmed-information notes. This does not require private research or the original spreadsheet.
 
 ## Netlify Deploy Preview
 
