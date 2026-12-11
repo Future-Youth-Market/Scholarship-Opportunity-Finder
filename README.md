@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. This workstation has 27 private research entries: six selected for the approved public snapshot and 21 held for further review. Private exports and the full review report remain ignored by Git. Another clone can build the six-record public site without private research; a local research preview requires an authorized import. Do not commit research files or upload a dev-server bundle.
+Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. All 27 research entries are now included in the approved public snapshot under the user's explicit publication instruction. Private exports and internal review reports remain ignored by Git. Another clone can build the public site without private research; a local research preview requires an authorized import. Do not commit research files or upload a dev-server bundle.
 
 ## Functionality
 
@@ -35,7 +35,7 @@ Open the localhost URL printed by Vite. The dev server is a **local research pre
 | `npm run build`                                                     | Validate approval evidence and build production `dist`                                 |
 | `npm run preview`                                                   | Serve the production build, **not** unapproved research                                |
 
-The public snapshot contains six approved records with matching decisions in `data/reviews.json`. [Approval scope and sources](docs/RELEASE-APPROVAL.md) document Olivia's user-relayed authorization to prepare public data and complete production testing. The other 21 entries remain excluded. No merge or production deployment was performed; those steps remain separate.
+The public snapshot contains all 27 records with matching decisions in `data/reviews.json`. [Publication scope and limitations](docs/ALL-LISTINGS-RELEASE.md) document the explicit instruction to include every listing and merge PR #2. Seven deadlines are unconfirmed or program-specific and sort last. Confirmation notes remain visible; publication approval does not mean every provider detail has been independently verified.
 
 ## Launch gate
 

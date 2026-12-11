@@ -1,5 +1,9 @@
 # Initial public dataset approval and scope
 
+Historical initial six-record scope. The user's subsequent explicit instruction
+to publish every scholarship and merge PR #2 supersedes this scope; see
+ALL-LISTINGS-RELEASE.md. All 27 entries are now included with visible limitations.
+
 ## Authorization
 
 On December 10, 2026, the user relayed Olivia Chevalier's response after reviewing

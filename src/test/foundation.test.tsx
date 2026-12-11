@@ -29,6 +29,27 @@ function view(
   );
 }
 describe("validation and discovery", () => {
+  it("displays confirmation notes and an unconfirmed deadline on public cards", () => {
+    view(
+      "/scholarships",
+      [
+        {
+          ...record,
+          reviewStatus: "approved",
+          notes: "SYNTHETIC deadline needs confirmation.",
+          deadlineText: "Varies by program",
+        },
+      ],
+      false,
+    );
+    expect(
+      screen.getByText(/SYNTHETIC deadline needs confirmation/),
+    ).toBeVisible();
+    expect(
+      screen.getByText(/Varies by program \(date unconfirmed\)/),
+    ).toBeVisible();
+    expect(screen.queryByText("Pending review")).not.toBeInTheDocument();
+  });
   it("shows approved listings on the production homepage without preview labels", () => {
     view("/", [{ ...record, reviewStatus: "approved" }], false);
     expect(

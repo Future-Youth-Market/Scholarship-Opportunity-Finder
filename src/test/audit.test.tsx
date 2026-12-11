@@ -14,6 +14,20 @@ const listing: Listing = {
 };
 
 describe("criteria regression cases", () => {
+  it("handles the explicit age formats in the full published dataset", () => {
+    for (const eligibility of [
+      "- Ages 16–26.",
+      "-Must be between 14 and 20 years old on the deadline.",
+      "-Open internationally to students ages 11–18.",
+    ]) {
+      expect(matchesCriteria({ ...listing, eligibility }, "", 30, 0)).toBe(
+        false,
+      );
+      expect(matchesCriteria({ ...listing, eligibility }, "", 18, 0)).toBe(
+        true,
+      );
+    }
+  });
   it("compares per-scholarship amounts in the published NFPA award format", () => {
     const award = "Multiple scholarships of $2,500";
     expect(awardAmount(award)).toBe(2500);

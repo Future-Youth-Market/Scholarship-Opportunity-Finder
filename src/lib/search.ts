@@ -72,16 +72,16 @@ export function matchesCriteria(
     .map((line) => line.replace(/^\s*[-~–—•*]\s*/, "").trim())
     .filter(
       (line) =>
-        /^(?:ages?\s*:|(?:applicants?|students?|candidates?)\s+(?:must be|aged?|ages?)\b|must be\b|be\b|unmarried\b)/i.test(
+        /^(?:ages?\s*:?\s*\d|open internationally to students ages?\b|(?:applicants?|students?|candidates?)\s+(?:must be|aged?|ages?)\b|must be\b|be\b|unmarried\b)/i.test(
           line,
         ) &&
         !/\b(?:if|unless|parent|parental|guardian|consent)\b/i.test(line) &&
         !/\bor\b/i.test(line.replace(/\bor (?:younger|older)\b/gi, "")),
     )
     .join("\n");
-  const range = eligibility.match(
-    /\bages?\s*:?\s*(\d{1,2})\s*[-–—]\s*(\d{1,2})\b/i,
-  );
+  const range =
+    eligibility.match(/\bages?\s*:?\s*(\d{1,2})\s*[-–—]\s*(\d{1,2})\b/i) ??
+    eligibility.match(/\bbetween\s+(\d{1,2})\s+and\s+(\d{1,2})\s+years?\b/i);
   const under = eligibility.match(
     /\bunder\s+(?:the age\s+(?:of\s+)?)?(\d{1,2})\b/i,
   );

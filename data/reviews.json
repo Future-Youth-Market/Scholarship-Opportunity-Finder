@@ -35,48 +35,216 @@
     "id": "ge-reagan-foundation-scholarship-program-47bbdf299e",
     "contentHash": "1f71ef59922f227d28c276aa9cfd1b4bae2032788271e1270ec9c3403957c3ad",
     "status": "approved",
-    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
     "reviewedAt": "2026-12-11",
-    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "taco-bell-live-mas-scholarship-53f097262d",
+    "contentHash": "26afe5dd3f3fa3c288ddd10a2c6a4c10077271db48b0da1732b62039bae1ef25",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
   },
   {
     "id": "jackie-robinson-foundation-scholarship-3eed87f78d",
     "contentHash": "f0560e6d186b49db82c74071d299ff0f16997c4b5a83cf83df739c121fc2af90",
     "status": "approved",
-    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
     "reviewedAt": "2026-12-11",
-    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "breanna-coleman-memorial-nursing-scholarship-86430f6bb6",
+    "contentHash": "9ba06310a8c725e498859ae7fd99b4541967bd9acf1f34413503add150b8c927",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
   },
   {
     "id": "appalachian-region-vocational-scholarship-f25359dacb",
     "contentHash": "489c2a246be5a3ff3734946d736b39bb2eeee8090f1f17c19f2061ffbd9db2da",
     "status": "approved",
-    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
     "reviewedAt": "2026-12-11",
-    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "technology-addiction-awareness-scholarship-40259baace",
+    "contentHash": "cd53fded1653f475e384ea0ff0c9be615d4a03dfd2e0bebab41da161130cc84f",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "optimist-international-essay-contest-4b23660566",
+    "contentHash": "fcb2bfcf03c1c259174841ea71b44632e66150755092f0d80bce5a259e5c2f33",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "elks-legacy-awards-2378b273b5",
+    "contentHash": "757821d13b6ad56e583ea9adcfffdae0e680545dcaf523a4577187ab196afbb3",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "davidson-fellows-scholarship-c729e46374",
+    "contentHash": "9c4db55c02b451c72e5d44072488e610f00308d47abf6e7a5be1974f5e9e11dc",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "thedream-us-national-scholarship-915b2bb1fe",
+    "contentHash": "34fb18c49c9731db883ccc02e1e7828b51f5f8d022e5497ece94e0514e0cf2cd",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "fisher-house-scholarships-for-military-children-8a5af913a0",
+    "contentHash": "2c2de0b84aae876538770e1f37ec6915e1d3edab9fd5807a63ff09fdee94bd9d",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "heroes-legacy-7593362cd2",
+    "contentHash": "8bb7b8fa19233339baa83f8d35f0f2a0a5b08f28e7c4679e75b90df860b630c4",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
   },
   {
     "id": "connex-foundation-skilled-trades-scholarship-af032511e2",
     "contentHash": "5f60fdbcd3e1bf94d700492638618b53ac99e2c0b8231d96973115f98aa7059a",
     "status": "approved",
-    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
     "reviewedAt": "2026-12-11",
-    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "horatio-alger-undergraduate-scholarships-c61af871b0",
+    "contentHash": "8216d766515f4d8fecd10040ec1f7ef691e28437590dbccafcc17e60034a8e6d",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
   },
   {
     "id": "nfpa-fluid-power-scholarship-fcd64a0bae",
     "contentHash": "32229f7ef8c316ef5ce333d405c21489582b5f74492dde4bc008a08f69e889c5",
     "status": "approved",
-    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
     "reviewedAt": "2026-12-11",
-    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
   },
   {
     "id": "national-eagle-scout-association-scholarship-59d333a65f",
     "contentHash": "e926721611d1455118408f151421fac653a4e77f6f1d22df7527d17e6d8069ae",
     "status": "approved",
-    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
     "reviewedAt": "2026-12-11",
-    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "american-council-of-the-blind-scholarships-34b2c83496",
+    "contentHash": "0e256a84c16528d01c08611a8f88864e6fba8183bd42bdaaf9bb543c13721fdd",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "society-of-women-engineers-emerging-first-year-scholars-e0fc97fbf3",
+    "contentHash": "1b1dd9770e2536239300fa60e9a9c7c50261fe3022725dae6bf26b496081da68",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "american-welding-society-national-scholarships-25c4683dbe",
+    "contentHash": "1e43c47fef1cfe5d089810dc873b27c967e9317dc590512f4fc0c386747dda0b",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "american-welding-society-district-scholarships-c39876c6b7",
+    "contentHash": "145db057d4428bd27928d7aaa2b4796b3d68553ce1f4cca642d89f63ba158cb9",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "university-of-the-aftermarket-foundation-scholarships-d460490688",
+    "contentHash": "07568a03f26c3ac195bfe00f7c3ef8212900b538c59e04d63a9611e4a794d436",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "pronto-network-scholarship-d234f3fe78",
+    "contentHash": "9fb0e515c597087f5a41f1dd3342daead33e91817669621af7c5450588382a4c",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "bumper-to-bumper-scholarship-9108d49328",
+    "contentHash": "279895e5244c5e0404054242039bcffaa78216f4779807098dc3b19ebd1de399",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "money-fit-national-scholarship-5f2fe81a49",
+    "contentHash": "782c8f558a7b33880f1254ba6219136c9e3fe42758ba87709e0ff583e2bdd7a3",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "bow-seat-blue-planet-awareness-contest-f227cd6ccb",
+    "contentHash": "fd760fbba535e3814389e5edf62e29144a96bee5d306c707ae5e5877e708d8dc",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "blue-grass-community-foundation-scholarships-6bfc1cd3f4",
+    "contentHash": "1120ba895cfc471033a8d49307ac353294e50c83771ae45ecafd197e577f079f",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
+  },
+  {
+    "id": "greater-hartford-gives-scholarships-1eea5a4b62",
+    "contentHash": "d8767eecaed1d8011f84a2bd7beb4a2b327c54269aecc9abeaa0ee87d1e1a20e",
+    "status": "approved",
+    "reviewer": "Aayush Jain (explicit user instruction in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User explicitly authorized merging PR #2 and publishing EVERY SCHOLARSHIP after receiving the exclusions report. All 27 real records included; unknown/program-specific deadlines and other confirmation notes remain visible. Accept only disclosed unknown-deadline flags and provider-authorized Taco Bell application-domain warning; no claim of complete independent verification. See docs/ALL-LISTINGS-RELEASE.md."
   }
 ]

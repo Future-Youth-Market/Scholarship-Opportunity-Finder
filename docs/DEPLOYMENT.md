@@ -13,17 +13,17 @@ publish pending research. Verify the resolved Netlify production command and SHA
 in the build log; remove a conflicting UI override if one exists.
 
 Run `npm run build` and `npm run preview` to reproduce the current public view.
-The public snapshot now contains six approved listings and passes the nonempty
-release gate. See RELEASE-APPROVAL.md for the authorized scope and remaining
-exclusions. Review the PR's production test evidence before authorizing merge
-and deployment. Node and npm configuration is unchanged.
+The public snapshot now contains all 27 listings and passes the nonempty release
+gate. The user explicitly authorized merging PR #2 and publishing every listing.
+See ALL-LISTINGS-RELEASE.md for the scope and visible confirmation notes. Verify
+the final PR checks and live deployment. Node and npm configuration is unchanged.
 
 No hosting connection, domain/DNS change or production publication was performed. Local development is the only preview of pending research.
 
 ## Local previews
 
 - `npm run dev`: private research preview on 127.0.0.1. Do not expose it on a public host or tunnel. This workstation has 27 private records; another clone has none until an authorized import.
-- `npm run check:release` followed by `npm run preview`: production-equivalent preview with six approved public records. This does not require private research or the original spreadsheet.
+- `npm run check:release` followed by `npm run preview`: production-equivalent preview with 27 approved public records, including visible unconfirmed-information notes. This does not require private research or the original spreadsheet.
 
 ## Netlify Deploy Preview
 

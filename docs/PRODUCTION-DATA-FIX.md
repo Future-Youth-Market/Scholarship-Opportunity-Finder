@@ -1,6 +1,21 @@
 # Production data investigation — December 10, 2026
 
-## Current status: six-record public snapshot prepared; merge/deployment pending
+## Current status: all 27 records prepared for the authorized release
+
+The user explicitly instructed merging PR #2 and putting every scholarship on
+the website. All 27 entries are generated using content-bound decisions. Known
+uncertainties are disclosed on cards and details; seven precise deadlines are
+absent and never sort as upcoming. The prior six-record limit is superseded.
+See ALL-LISTINGS-RELEASE.md for authorization, accepted warning classes and
+limitations. No research Last Checked date was invented.
+
+Release checks pass with 37 tests. Production browser tests cover all 27 entries
+and 81 width-specific detail-page/refresh checks at 375, 768 and 1440px, notes,
+all filters/sorts, no horizontal overflow or console errors. Explicit age formats
+in the expanded dataset received regression coverage. Merge and live Netlify
+verification are tracked separately in the PR and final report.
+
+## Previous six-record stage (historical)
 
 Olivia's authorization to prepare public data and complete production testing
 has now been relayed by the user. Six zero-warning records were selected,
