@@ -1,1 +1,80 @@
-[]
+[
+  {
+    "id": "ge-reagan-foundation-scholarship-program-47bbdf299e",
+    "name": "GE-Reagan Foundation Scholarship Program",
+    "provider": "Ronald Reagan Presidential Foundation & Institute and GE",
+    "informationUrl": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+    "award": "Up to $40,000 ($10,000 annually)",
+    "eligibility": "U.S. High school seniors who:\n~ have at least a 3.0 GPA on a 4.0 Scale\n~ Are U.S. Citizens\n~ are current High school Seniors in winter 2026 or spring 2027\n~ Plan to attend an accredited 4-year undergraduate college or university full-time during the 2027-2028 academic year\n~ Demonstrate leadership, integrity, drive, and citizenship",
+    "restrictions": "Can only be renewed for 3 additional years after the initial award, with a maximum total potential amount of $40,000 (must continue to meet the eligibility requirements)",
+    "applicationUrl": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+    "deadline": "2027-01-07",
+    "lastChecked": "2026-10-30",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "jackie-robinson-foundation-scholarship-3eed87f78d",
+    "name": "Jackie Robinson Foundation Scholarship",
+    "provider": "Jackie Robinson Foundation",
+    "informationUrl": "https://jackierobinson.org/",
+    "award": "Up to $35,000 over 4 years",
+    "eligibility": "– Be a graduating high school senior\n– Be a United States citizen\n– Present evidence of financial need\n– Demonstrate a record of academic excellence\n– Demonstrate leadership potential and a dedication to community service\n– Plan to attend an accredited and approved 4-year college within the United States or affiliated with a United States-based college or university\n– Have not accrued more than 25% of credits needed to graduate from college.",
+    "restrictions": "Must meet all of the eligibility requirements.",
+    "applicationUrl": "https://jackierobinson.org/apply/",
+    "deadline": "2027-01-14",
+    "lastChecked": "2026-11-07",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "appalachian-region-vocational-scholarship-f25359dacb",
+    "name": "Appalachian Region Vocational Scholarship",
+    "provider": "Bold.org",
+    "informationUrl": "https://bold.org/",
+    "award": "$1,000",
+    "eligibility": "- High school or undergraduate student.\n- First-generation college student.\n- Resident of Kentucky, West Virginia, or Virginia.\n- Pursuing trade school, or a traditional two- or four-year college STEM career, with a focus on engineering.",
+    "restrictions": "Must meet all of the eligibility requirements.",
+    "applicationUrl": "https://bold.org/scholarships/appalachian-region-vocational-scholarship/",
+    "deadline": "2027-01-24",
+    "lastChecked": "2026-11-07",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "connex-foundation-skilled-trades-scholarship-af032511e2",
+    "name": "Connex Foundation Skilled Trades Scholarship",
+    "provider": "Connex Foundation",
+    "informationUrl": "https://www.connexfoundation.org/",
+    "award": "Up to $5,000",
+    "eligibility": "- Must be a U.S. or Canadian citizen or permanent legal resident.\n- Must be at least a graduating high school senior or have an equivalent GED\n- Must plan to enroll full-time in a program for skilled trades, construction, or facilities management\n- Must have at least a 2.5/4.0 GPA\n- Must have extracurricular, community service, or work experience",
+    "restrictions": "Applicants must not be the spouse, child, stepchild, grandchild, or step-grandchild of a current Connex Foundation employee, scholarship committee member, or board member. Funds are paid to the educational institution directly for the enrolled term and cannot be deferred to another school year.",
+    "applicationUrl": "https://www.connexfoundation.org/scholarship-opportunities/",
+    "deadline": "2027-02-15",
+    "lastChecked": "2026-11-08",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "nfpa-fluid-power-scholarship-fcd64a0bae",
+    "name": "NFPA Fluid Power Scholarship",
+    "provider": "National Fluid Power Association",
+    "informationUrl": "https://www.nfpa.com/",
+    "award": "Multiple scholarships of $2,500",
+    "eligibility": "- Open to high school seniors and students attending community colleges, technical colleges, and universities.\n- Must enroll in a relevant program where fluid-power technology is taught.\n- Related fields include engineering, robotics, mechatronics, automation, automotive technology, and industrial maintenance.\n- Must complete the online application and a 400–500-word essay\n- Letters of recommendation must be received by February 8, 2027.\n- Minimum 2.5 GPA on a 4.0 scale.\n- Submit enrollment verification, an unofficial transcript, and a 200-word response about activities, community involvement, and experience.",
+    "restrictions": "Not open to master's or PHD students, not available to college students graduating in spring 2027, the program must have a relevant connection to fluid power, essay responses must be your own work, and accurately reflect your experiences",
+    "applicationUrl": "https://www.nfpa.com/grantsandscholarships",
+    "deadline": "2027-02-01",
+    "lastChecked": "2026-11-13",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "national-eagle-scout-association-scholarship-59d333a65f",
+    "name": "National Eagle Scout Association Scholarship",
+    "provider": "National Eagle Scout Association",
+    "informationUrl": "https://nesa.org/scholarships/",
+    "award": "Varies",
+    "eligibility": "- Must have earned the rank of Eagle Scout\n- Must be an active member of NESA\n- Must be enrolled in or accepted by an accredited educational institution as a full-time student\n- Must be a high school senior through an undergraduate junior, and students up to the halfway point of an associate or skilled trade program.\n- Must demonstrate involvement in school, scouting, and community service\n- Full-time enrollment means at least 12 credit hours.\n- Eagle Board of Review date must be on or before January 24, 2027.",
+    "restrictions": "NESA scholarship can only be received once, must maintain NESA membership during each award period, must remain enrolled full time, U.S. military academy and graduate students aren't eligible, some awards require enrollment at a 4-year college, and scholarship payments go directly to the selected educational institution",
+    "applicationUrl": "https://nesa.org/scholarships/",
+    "deadline": "2027-02-01",
+    "lastChecked": "2026-11-14",
+    "reviewStatus": "approved"
+  }
+]

@@ -1,6 +1,31 @@
 # Production data investigation — December 10, 2026
 
-## Status: launch blocked, publication approval required
+## Current status: six-record public snapshot prepared; merge/deployment pending
+
+Olivia's authorization to prepare public data and complete production testing
+has now been relayed by the user. Six zero-warning records were selected,
+assigned content-bound decisions through the existing CLI and generated into
+the public JSON. All 27 private records remain preserved; the other 21 are held
+out of this initial snapshot. See RELEASE-APPROVAL.md for scope, sources and the
+distinction between dataset authorization and merge/deployment approval.
+
+Production testing also reproduced an award-filter bug for NFPA's “Multiple
+scholarships of $2,500” text. The parser now recognizes that explicit per-award
+amount; a regression verifies the $2,000 and $3,000 filter boundaries without
+changing source award information. The suite now contains 35 tests.
+
+The six-record production build passed `check:release`, including validation,
+TypeScript, lint, all 35 tests and compilation. Headless Edge verified real
+homepage/directory counts, all six detail routes with refresh at 375/768/1440px,
+names/providers, awards, check dates, official link destinations, keyword search,
+location/age/award controls, all four sorts, empty/invalid states and keyboard
+skip navigation. No overflow or console errors were observed. All 21 excluded
+research records and reviewer/decision notes were absent from production assets.
+Safe local evidence is under ignored `reports/production-approved-*.png` and
+`reports/production-approved-browser-results.json`. The live Netlify site has
+not been redeployed or verified by these local checks.
+
+## Initial investigation before authorization
 
 `main` at `df456b2` contains the application, but both the public scholarship
 snapshot and content-review decisions are empty arrays. Local private research

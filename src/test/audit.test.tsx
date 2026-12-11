@@ -14,6 +14,16 @@ const listing: Listing = {
 };
 
 describe("criteria regression cases", () => {
+  it("compares per-scholarship amounts in the published NFPA award format", () => {
+    const award = "Multiple scholarships of $2,500";
+    expect(awardAmount(award)).toBe(2500);
+    expect(matchesCriteria({ ...listing, award }, "", undefined, 2000)).toBe(
+      true,
+    );
+    expect(matchesCriteria({ ...listing, award }, "", undefined, 3000)).toBe(
+      false,
+    );
+  });
   it("compares explicit decimals and ranges without accepting malformed amounts", () => {
     expect(awardAmount("$1,500.50")).toBe(1500.5);
     expect(awardAmount("$25,000–100,000")).toBe(100000);

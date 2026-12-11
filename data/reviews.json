@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "appalachian-region-vocational-scholarship-f25359dacb",
+    "contentHash": "e19a8206030dfb59773fdc342dc31dc9b0824f658f950e6107396316fb72896a",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "connex-foundation-skilled-trades-scholarship-af032511e2",
+    "contentHash": "15ff349538a7e954fb0121cc90a173bd888c98fb71b74623c69f2574e0c86509",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "nfpa-fluid-power-scholarship-fcd64a0bae",
+    "contentHash": "c184d1b3a865633a6f9438cf7e37bfb1a9b714b8d1c5c07135381be1dbdf6ba8",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "national-eagle-scout-association-scholarship-59d333a65f",
+    "contentHash": "045fc747fad9ca8d2c298c244fb2fe664b3141a0e2992b1916ae14fe951ca37b",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "ge-reagan-foundation-scholarship-program-47bbdf299e",
+    "contentHash": "1f71ef59922f227d28c276aa9cfd1b4bae2032788271e1270ec9c3403957c3ad",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "jackie-robinson-foundation-scholarship-3eed87f78d",
+    "contentHash": "f0560e6d186b49db82c74071d299ff0f16997c4b5a83cf83df739c121fc2af90",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "appalachian-region-vocational-scholarship-f25359dacb",
+    "contentHash": "489c2a246be5a3ff3734946d736b39bb2eeee8090f1f17c19f2061ffbd9db2da",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "connex-foundation-skilled-trades-scholarship-af032511e2",
+    "contentHash": "5f60fdbcd3e1bf94d700492638618b53ac99e2c0b8231d96973115f98aa7059a",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "nfpa-fluid-power-scholarship-fcd64a0bae",
+    "contentHash": "32229f7ef8c316ef5ce333d405c21489582b5f74492dde4bc008a08f69e889c5",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+  },
+  {
+    "id": "national-eagle-scout-association-scholarship-59d333a65f",
+    "contentHash": "e926721611d1455118408f151421fac653a4e77f6f1d22df7527d17e6d8069ae",
+    "status": "approved",
+    "reviewer": "Olivia Chevalier (approval relayed in project chat)",
+    "reviewedAt": "2026-12-11",
+    "note": "User-relayed Olivia authorization after report review, 2026-12-10: prepare public dataset and complete production testing; initial six-record scope and source checks in docs/RELEASE-APPROVAL.md. Five provider-backed eligibility/restriction refinements are documented in docs/RELEASE-APPROVAL.md under the authorization to prepare public data. No warning override; merge/deployment approval remains separate."
+  }
+]

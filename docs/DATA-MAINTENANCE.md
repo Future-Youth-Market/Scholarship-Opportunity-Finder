@@ -10,7 +10,7 @@ snapshot. None of these steps implies authorization for the next one.
 all normal checks. Netlify production and CI enforce the release gate. A green
 ordinary build with zero records is not launch-ready. See PRODUCTION-DATA-FIX.md.
 
-Avanthi owns source research; Olivia controls publication approval. Last Checked is not a publication decision. No real record was approved automatically.
+Avanthi owns source research; Olivia controls publication approval. Last Checked is not a publication decision. Six records were selected under Olivia's user-relayed authorization to prepare public data and test production; see RELEASE-APPROVAL.md. No record was approved merely because it was imported.
 
 ## Repeatable update
 
@@ -26,7 +26,7 @@ Avanthi owns source research; Olivia controls publication approval. Last Checked
 npm run review:data -- set RECORD-ID approved "Actual reviewer name" "Source links checked; content approved for the stated cycle"
 ```
 
-For records with warnings, the command stops and prints them. Resolve the source problem first where appropriate. If an authorized reviewer has deliberately accepted the remaining warnings, rerun with `--acknowledge-warnings`. Never use a made-up reviewer name or approve simply because a Last Checked date exists. To hold a record use `needs-correction` or `pending-review` in place of `approved`, with a reason. Decisions are stored in `data/reviews.json`. No genuine approval has been entered in this implementation.
+For records with warnings, the command stops and prints them. Resolve the source problem first where appropriate. If an authorized reviewer has deliberately accepted the remaining warnings, rerun with `--acknowledge-warnings`. Never use a made-up reviewer name or approve simply because a Last Checked date exists. To hold a record use `needs-correction` or `pending-review` in place of `approved`, with a reason. Decisions are stored in `data/reviews.json`. Current approvals and their authorization scope are documented in RELEASE-APPROVAL.md.
 
 8. Run `npm run generate:data`. It writes only exact-content approved entries into `src/data/scholarships.json`. With no approved records it refuses to clear an existing dataset unless `--allow-empty` is explicitly supplied. This generates content, not a deployment or publication authorization.
 9. Run `npm run check`, then `npm run build` and `npm run preview` to inspect exactly the approved public view. Review additions, changes and removals in the Git diff. Check provider links manually and mobile usability.

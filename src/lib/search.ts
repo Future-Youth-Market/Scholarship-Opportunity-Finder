@@ -19,7 +19,7 @@ export function awardAmount(award?: string): number | undefined {
   if (!text) return undefined;
   const amount = "(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d{1,2})?";
   const pattern = new RegExp(
-    "^(?:up to\\s+)?\\$(" +
+    "^(?:(?:up to|multiple scholarships of)\\s+)?\\$(" +
       amount +
       ")(?:\\s*[-–—]\\s*\\$?(" +
       amount +
