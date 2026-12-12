@@ -2,11 +2,7 @@
 
 ## Superseding review — December 12, 2026
 
-The current feature branch proposes eight approved records and nineteen held
-records under Olivia's December 12 message; no validation warnings are accepted.
-See DECEMBER-12-APPROVAL.md. Earlier all-record publication was a separate release
-and is not approval authority for the held records on this proposal. No merge or
-production redeployment is part of this review task. Historical findings follow.
+The current feature branch prepares all 27 original research records under the updated instruction, preserving the prior eight and correcting the remaining nineteen. See DECEMBER-12-APPROVAL.md for provider evidence and explicit remaining limitations. No merge or production redeployment is part of this task. Historical findings follow.
 
 ## Current status: all 27 records prepared for the authorized release
 

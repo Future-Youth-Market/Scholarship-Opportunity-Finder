@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. This branch proposes **8 approved public records and 19 held records** under Olivia Chevalier's December 12, 2026 approval. All 27 original research entries are preserved privately. A clean checkout can build the eight-record public snapshot without private research; local research preview requires an authorized import. Do not commit research files or upload a dev-server bundle.
+Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. This branch prepares **all 27 original research records** for public display under the updated all-27 instruction, preserving the previously corrected eight. Private exports and internal reports remain ignored. A clean checkout builds the public snapshot without private research; a local research preview requires an authorized import.
 
 ## Functionality
 
@@ -35,9 +35,9 @@ Open the localhost URL printed by Vite. The dev server is a **local research pre
 | `npm run build`                                                     | Validate approval evidence and build production `dist`                                 |
 | `npm run preview`                                                   | Serve the production build, **not** unapproved research                                |
 
-The generated public JSON on this branch contains **8** approved records, with matching decisions naming **Olivia Chevalier** and referencing her **December 12, 2026** message. **19** records are held for unresolved accuracy, eligibility, award or deadline issues. No outstanding validation warning was accepted. [Current authority, exact IDs, provenance and source checks](docs/DECEMBER-12-APPROVAL.md) supersede earlier blanket approvals.
+The generated public JSON contains **27 listings**, all from the original reviewed workbook, with matching content-bound decisions. Eight prior Olivia approvals remain unchanged; nineteen additional preparation decisions cite the explicit all-27 instruction and are attributed to Aayush. [Current scope, official-provider corrections and limitations for final review](docs/DECEMBER-12-APPROVAL.md).
 
-**Published versus proposed:** the last verified production release still contains **27** listings at merge commit `2ff3c193e85dee4590d0dab442030f683863ea61`. This work prepares a corrective eight-record snapshot for PR review; it does not merge or redeploy production. After Olivia reviews the PR, deploying it would reduce the public count to eight until the held research issues are resolved. Use `npm run check:release` then `npm run preview` to inspect this proposed production build.
+**Published versus proposed:** the last verified production release contains **27** listings at merge commit `2ff3c193e85dee4590d0dab442030f683863ea61`. PR #3 now proposes a corrected **27-record** snapshot, not a reduction to eight. Five previously uncertain deadlines are confirmed; Optimist and Horatio Alger retain provider-confirmed variable/program-specific dates as text. Digital Responsibility residency wording, UAF donor-specific rules and Elks midday wording remain explicitly disclosed for Olivia’s final review. No merge or production redeployment is authorized yet. Run `npm run check:release`, then `npm run preview`.
 
 ## Launch gate
 

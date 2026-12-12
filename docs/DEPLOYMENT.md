@@ -2,12 +2,7 @@
 
 ## December 12 review hold
 
-This feature branch proposes eight approved records and nineteen holds under
-DECEMBER-12-APPROVAL.md. Do not merge it or redeploy production until Olivia
-reviews the new PR. The existing live twenty-seven-record release is unchanged.
-Use `npm run check:release` and `npm run preview` for local production testing;
-neither requires the private research files. Earlier release notes below are
-historical and do not override the December 12 scope.
+PR #3 now prepares all 27 original records with provider corrections and visible uncertainty. See DECEMBER-12-APPROVAL.md for the final-review limitations. Do not merge or redeploy production before Olivia reviews it. The existing live 27-record release is unchanged. Run `npm run check:release` and `npm run preview`; private research is not required. Earlier release notes are historical.
 
 ## Current release gate (December 10, 2026)
 
