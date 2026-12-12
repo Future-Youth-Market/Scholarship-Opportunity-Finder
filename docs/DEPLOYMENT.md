@@ -1,5 +1,14 @@
 # Netlify deployment — approval required
 
+## December 12 review hold
+
+This feature branch proposes eight approved records and nineteen holds under
+DECEMBER-12-APPROVAL.md. Do not merge it or redeploy production until Olivia
+reviews the new PR. The existing live twenty-seven-record release is unchanged.
+Use `npm run check:release` and `npm run preview` for local production testing;
+neither requires the private research files. Earlier release notes below are
+historical and do not override the December 12 scope.
+
 ## Current release gate (December 10, 2026)
 
 The application has now been merged into main. The historical audit below

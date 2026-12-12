@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. All 27 research entries are now included in the approved public snapshot under the user's explicit publication instruction. Private exports and internal review reports remain ignored by Git. Another clone can build the public site without private research; a local research preview requires an authorized import. Do not commit research files or upload a dev-server bundle.
+Open the localhost URL printed by Vite. The dev server is a **local research preview** with an explicit banner. This branch proposes **8 approved public records and 19 held records** under Olivia Chevalier's December 12, 2026 approval. All 27 original research entries are preserved privately. A clean checkout can build the eight-record public snapshot without private research; local research preview requires an authorized import. Do not commit research files or upload a dev-server bundle.
 
 ## Functionality
 
@@ -35,7 +35,9 @@ Open the localhost URL printed by Vite. The dev server is a **local research pre
 | `npm run build`                                                     | Validate approval evidence and build production `dist`                                 |
 | `npm run preview`                                                   | Serve the production build, **not** unapproved research                                |
 
-The public snapshot contains all 27 records with matching decisions in `data/reviews.json`. [Publication scope and limitations](docs/ALL-LISTINGS-RELEASE.md) document the explicit instruction to include every listing and merge PR #2. Seven deadlines are unconfirmed or program-specific and sort last. Confirmation notes remain visible; publication approval does not mean every provider detail has been independently verified.
+The generated public JSON on this branch contains **8** approved records, with matching decisions naming **Olivia Chevalier** and referencing her **December 12, 2026** message. **19** records are held for unresolved accuracy, eligibility, award or deadline issues. No outstanding validation warning was accepted. [Current authority, exact IDs, provenance and source checks](docs/DECEMBER-12-APPROVAL.md) supersede earlier blanket approvals.
+
+**Published versus proposed:** the last verified production release still contains **27** listings at merge commit `2ff3c193e85dee4590d0dab442030f683863ea61`. This work prepares a corrective eight-record snapshot for PR review; it does not merge or redeploy production. After Olivia reviews the PR, deploying it would reduce the public count to eight until the held research issues are resolved. Use `npm run check:release` then `npm run preview` to inspect this proposed production build.
 
 ## Launch gate
 

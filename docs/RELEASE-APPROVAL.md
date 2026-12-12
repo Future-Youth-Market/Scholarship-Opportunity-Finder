@@ -1,5 +1,10 @@
 # Initial public dataset approval and scope
 
+Historical preparation notes. The authoritative approval date/reference for the
+current proposal is **December 12, 2026**, as now supplied by the user; see
+DECEMBER-12-APPROVAL.md. Earlier date/scope attributions below are not current
+approval evidence. The proposed snapshot has eight approvals and nineteen holds.
+
 Historical initial six-record scope. The user's subsequent explicit instruction
 to publish every scholarship and merge PR #2 supersedes this scope; see
 ALL-LISTINGS-RELEASE.md. All 27 entries are now included with visible limitations.

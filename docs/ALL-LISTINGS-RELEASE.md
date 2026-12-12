@@ -1,5 +1,10 @@
 # All-listings publication authorization
 
+Historical record of the earlier release. **Superseded for the current proposed
+release by DECEMBER-12-APPROVAL.md:** no outstanding warnings are accepted; only
+eight reviewed records are approved and nineteen are held. This branch does not
+authorize another merge or production redeployment before Olivia's PR review.
+
 The user explicitly requested: “okay now merge PR #2 and put EVERY SCHOLARSHIP
 ON THE WEBSITE”, after receiving the six-record release and 21-record exclusions
 report. This supersedes the initial six-record preparation scope. It authorizes
