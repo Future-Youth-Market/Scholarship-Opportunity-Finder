@@ -1,5 +1,9 @@
 # Netlify deployment — approval required
 
+## December 12 review hold
+
+PR #3 now prepares all 27 original records with provider corrections and visible uncertainty. See DECEMBER-12-APPROVAL.md for the final-review limitations. Do not merge or redeploy production before Olivia reviews it. The existing live 27-record release is unchanged. Run `npm run check:release` and `npm run preview`; private research is not required. Earlier release notes are historical.
+
 ## Current release gate (December 10, 2026)
 
 The application has now been merged into main. The historical audit below

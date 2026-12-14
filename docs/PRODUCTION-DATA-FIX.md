@@ -1,5 +1,9 @@
 # Production data investigation — December 10, 2026
 
+## Superseding review — December 12, 2026
+
+The current feature branch prepares all 27 original research records under the updated instruction, preserving the prior eight and correcting the remaining nineteen. See DECEMBER-12-APPROVAL.md for provider evidence and explicit remaining limitations. No merge or production redeployment is part of this task. Historical findings follow.
+
 ## Current status: all 27 records prepared for the authorized release
 
 The user explicitly instructed merging PR #2 and putting every scholarship on

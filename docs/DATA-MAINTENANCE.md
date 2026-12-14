@@ -10,7 +10,7 @@ snapshot. None of these steps implies authorization for the next one.
 all normal checks. Netlify production and CI enforce the release gate. A green
 ordinary build with zero records is not launch-ready. See PRODUCTION-DATA-FIX.md.
 
-Avanthi owns source research; Olivia controls project publication approval. Last Checked is not a publication decision. The user explicitly authorized every listing and merging PR #2 after receiving the exclusions report; all 27 are now included with disclosed limitations. See ALL-LISTINGS-RELEASE.md. No record was approved merely because it was imported.
+Avanthi owns source research; Olivia controls publication approval. Last Checked is not a publication decision. The current user instruction prepares all 27 original records with provider corrections and visible uncertainty, preserving eight prior approvals. Nineteen technical preparation decisions are attributed to Aayush; no specific Olivia warning acceptance is fabricated. See DECEMBER-12-APPROVAL.md. The existing CLI acknowledges only confirmed variable/program-specific deadline flags on Optimist and Horatio Alger. Final PR review must consider the documented residency, donor-rule and cutoff-wording limitations before merging or redeploying.
 
 ## Repeatable update
 
